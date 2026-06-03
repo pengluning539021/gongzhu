@@ -1,0 +1,9 @@
+{
+  "name": "公主项目V1.0",
+  "version": 1,
+  "id": 1,
+  "size": 1800000,
+  "chip": "esp32s3",
+  "ota": "https://pengluning539021.github.io/gongzhu/ota/xiaozhi-esp32.bin",
+  "changelog": "GC9D01圆形屏 | 唤醒词：公主"
+}
